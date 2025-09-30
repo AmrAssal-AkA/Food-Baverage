@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food&Bavarage</title>
+    <link rel="icon" type="image/svg" href="./assets/icons/icon.svg" />
+    <link rel="stylesheet" type="text/css" href="./css/style.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="nav">
+            <span class="logoHundler">
+                <img src="./assets/icons/logo.jpeg" alt="Food&Bavarge Logo" />
+            </span>
+            <div class="nav-links" id="navlinks">
+                <ul >
+                    <li>
+                        <a href="./index.html" >Home</a>
+                    </li>
+                    <li>
+                        <a href="./porduct.html" >Product</a>
+                    </li>
+                    <li>
+                        <a href="./About.html" class="active">About</a>
+                    </li>
+                    <li>
+                        <a href="./contact.html" >Contact</a>
+                    </li>
+                </ul>
+            </div>
+                <div class="menu-toggle" id="menu-toggle">
+                    &#9776;
+                </div>
+        </div>  
+
+        <section class="story-section">
+            <div class="container">
+                <div class="story-layout">
+                    <div class="story-text">
+                        <h2 class="section-heading" style="text-align: left;">Our Story</h2>
+                        <p>
+                            It all began in a small home kitchen in 2010, sparked by a simple idea: that food should be both exceptionally delicious and genuinely wholesome. What started as a passion project, sharing handcrafted recipes with friends and family, quickly blossomed into a beloved local brand, known for its unwavering commitment to quality, sustainability, and unforgettable flavors.
+                        </p>
+                        <p>
+                            Today, we continue to honor those roots. We handcraft our products in small batches, ensuring that every single item meets our exacting standards before it reaches your table. We believe in the power of real ingredients and traditional techniques to create food that not only tastes good but feels good, too.
+                        </p>
+                    </div>
+                    <div class="story-image">
+                        <img src="./assets/images/AboutPage.jpeg" alt="A bowl of fresh, delicious salad">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- "Our Mission" Section -->
+        <section class="mission-section">
+            <div class="container">
+                <div class="mission-statement">
+                    <h2 class="section-heading">Our Mission</h2>
+                    <p>
+                        We believe that good food brings people together and nourishes both body and soul. Our mission is to create products that delight the senses, support sustainable food systems, and celebrate the rich traditions of culinary craftsmanship.
+                    </p>
+                </div>
+
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="icon"><i class="fa-solid fa-leaf"></i></div>
+                        <h3>Quality Ingredients</h3>
+                        <p>We source the finest ingredients from trusted suppliers who share our commitment to quality and sustainability.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="icon"><i class="fa-solid fa-mortar-pestle"></i></div>
+                        <h3>Traditional Methods</h3>
+                        <p>We honor time-tested techniques and methods that bring out the best flavors and textures in our products.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="icon"><i class="fa-solid fa-earth-americas"></i></div>
+                        <h3>Sustainability</h3>
+                        <p>We're committed to environmentally responsible practices throughout our supply chain and operations.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+   
+
+        <footer class="footer">
+    <div class="footer-container">
+        
+    <div class="footer-col">
+    <h3>Food&Baverage</h3>
+    <p>Premium food and beverage products with quality ingredients and exceptional taste.</p>
+    </div>
+
+    <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+        <li><a href="/index.htm">Home</a></li>
+        <li><a href="/porduct.htm">Products</a></li>
+        <li><a href="/About.htm">About Us</a></li>
+        <li><a href="/contact.htm">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+        <h3>Contact Us</h3>
+        <p>Fawzy Mouaz,sumoha<br>
+        Alexandria, EG </p>
+        <p>Phone: (+20) 1288454289<br>
+        Email: info@Food&Baverege@gmail.com</p>
+        <div class="social-icons">
+        <a href="#">📘</a>
+        <a href="#">📸</a>
+        <a href="#">🐦</a>
+    </div>
+    </div>
+    </div>
+
+    <div class="footer-bottom">
+    <p>© 2025 Food & Baverage. All rights reserved.</p>
+    </div>
+</footer>
+    </div>
+    <script  >
+        const menutoggle = document.getElementById("menu-toggle");
+        const navlinks = document.getElementById("navlinks")
+
+        menutoggle.addEventListener("click", () =>{
+            navlinks.classList.toggle("show")
+        })
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
