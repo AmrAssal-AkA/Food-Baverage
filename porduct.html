@@ -3,166 +3,162 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Food&Bavarage</title>
+    <title>Products | Food &amp; Beverage</title>
     <link rel="icon" type="image/svg" href="./assets/icons/icon.svg" />
-    <link rel="stylesheet" type="text/css" href="./css/style.css" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="./css/style.css" />
 </head>
 <body>
     <div class="container-fluid p-0 m-0">
-        <Header class="nav">
-            <span class="logoHundler">
-                <img src="./assets/icons/logo.jpeg" alt="Food&Bavarge Logo" />
-            </span>
-            <div class="nav-links" id="navlinks">
-                <ul >
+        <header class="nav">
+            <a href="./index.html" class="logoHundler">
+                <img src="./assets/icons/logo.jpeg" alt="Food &amp; Beverage Logo" />
+            </a>
+            <nav class="nav-links" id="navlinks" aria-label="Main navigation">
+                <ul>
                     <li>
-                        <a href="/" >Home</a>
+                        <a href="./index.html">Home</a>
                     </li>
                     <li>
                         <a href="./porduct.html" class="active">Product</a>
                     </li>
                     <li>
-                        <a href="./About.html" >About</a>
+                        <a href="./About.html">About</a>
                     </li>
                     <li>
-                        <a href="./contact.html" >Contact</a>
+                        <a href="./contact.html">Contact</a>
                     </li>
                 </ul>
-            </div>
-                <div class="menu-toggle" id="menu-toggle">
-                    &#9776;
-                </div>
-        </Header>  
+            </nav>
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                &#9776;
+            </button>
+        </header>
 
         <section class="products-page">
             <div class="header-product">
-            <h4>Our Product</h4>
-            <p>Discover our selection of premium food and beverage products, crafted with care using the finest ingredients.</p>
+                <h1>Our Products</h1>
+                <p>Discover our selection of premium food and beverage products, crafted with care using the finest ingredients.</p>
             </div>
-            <div class="row mt-5">
+            <div class="products-container">
                 <div class="products-grid">
-                <div class="product-card">
-                    <img src="./assets/images/product1.jpeg" alt="organic coffee" class="product-image"/>
-                <div class="product-info" >
-                    <h3 class="product-title">Organic Coffee Blend</h3>
-                    <p class="product-description">A smooth, rich blend of organic coffee beans with notes of chocolate and caramel.</p>
-                    <div class="product-footer">
-                        <span class="product-price">$14.99</span>
-                        <a href="#" class="view-details-btn">View Details</a>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <img src="./assets/images/product1.jpeg" alt="Organic Coffee Blend" class="product-image" />
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Organic Coffee Blend</h3>
+                            <p class="product-description">A smooth, rich blend of organic coffee beans with notes of chocolate and caramel.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$14.99</span>
+                                <a href="#" class="view-details-btn">View Details</a>
+                            </div>
+                        </div>
                     </div>
-                </div>
-                </div>
-                <div class="product-card">
-                <img src="./assets/images/Bread.jpg" alt="Artisan Sourdough Bread" class="product-image">
-                <div class="product-info">
-                    <h3 class="product-title">Artisan Sourdough Bread</h3>
-                    <p class="product-description">Handcrafted sourdough bread made with traditional fermentation methods and organic flour.</p>
-                    <div class="product-footer">
-                        <span class="product-price">$8.49</span>
-                        <a href="#" class="view-details-btn">View Details</a>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <img src="./assets/images/Bread.jpg" alt="Artisan Sourdough Bread" class="product-image" />
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Artisan Sourdough Bread</h3>
+                            <p class="product-description">Handcrafted sourdough bread made with traditional fermentation methods and organic flour.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$8.49</span>
+                                <a href="#" class="view-details-btn">View Details</a>
+                            </div>
+                        </div>
                     </div>
-                </div>
-                </div>
-                <div class="product-card">
-            <img src="./assets/images/product3.jpeg" alt="Premium Honey Collection" class="product-image">
-                <div class="product-info">
-                    <h3 class="product-title">Premium Honey Collection</h3>
-                    <p class="product-description">Pure, raw honey harvested from sustainable apiaries, perfect for tea, baking, or straight from the jar.</p>
-                    <div class="product-footer">
-                        <span class="product-price">$12.99</span>
-                        <a href="#" class="view-details-btn">View Details</a>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <img src="./assets/images/product3.jpeg" alt="Premium Honey Collection" class="product-image" />
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Premium Honey Collection</h3>
+                            <p class="product-description">Pure, raw honey harvested from sustainable apiaries, perfect for tea, baking, or straight from the jar.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$12.99</span>
+                                <a href="#" class="view-details-btn">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <img src="./assets/images/product4jpeg.jpeg" alt="Gourmet Pasta Sauce" class="product-image" />
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Gourmet Pasta Sauce</h3>
+                            <p class="product-description">Slow-simmered tomato sauce made with heirloom tomatoes, fresh herbs, and extra virgin olive oil.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$9.99</span>
+                                <a href="#" class="view-details-btn">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <img src="./assets/images/product5.jpeg" alt="Cold-Pressed Juice" class="product-image" />
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Cold-Pressed Juice</h3>
+                            <p class="product-description">Refreshing juice blend made from organic fruits and vegetables, cold-pressed to preserve natural nutrients and vibrant flavor.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$7.99</span>
+                                <a href="#" class="view-details-btn">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <img src="./assets/images/produt6.jpeg" alt="Artisan Cheese Selection" class="product-image" />
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Artisan Cheese Selection</h3>
+                            <p class="product-description">A curated selection of handcrafted cheeses from small-batch producers around the world.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$24.99</span>
+                                <a href="#" class="view-details-btn">View Details</a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
-            </div>
-            </div>
-                <div class="products-container">
-                <div class="products-grid">
-                <div class="product-card">
-                    <img src="./assets/images/product4jpeg.jpeg" alt="Gourmet Pasta Sauce" class="product-image"/>
-                <div class="product-info" >
-                    <h3 class="product-title">Gourmet Pasta Sauce</h3>
-                    <p class="product-description">Slow-simmered tomato sauce made with heirloom tomatoes, fresh herbs, and extra virgin olive oil.</p>
-                    <div class="product-footer">
-                        <span class="product-price">$9.99</span>
-                        <a href="#" class="view-details-btn">View Details</a>
-                    </div>
-                </div>
-                </div>
-                <div class="product-card">
-                <img src="./assets/images/product5.jpeg" alt="Cold-Pressed Juice" class="product-image">
-                <div class="product-info">
-                    <h3 class="product-title">Cold-Pressed Juice</h3>
-                    <p class="product-description">Refreshing juice blend made from organic fruits and vegetables, cold-pressed to preserve</p>
-                    <div class="product-footer">
-                        <span class="product-price">$7.99</span>
-                        <a href="#" class="view-details-btn">View Details</a>
-                    </div>
-                </div>
-                </div>
-                <div class="product-card">
-            <img src="./assets/images/produt6.jpeg" alt="Artisan Cheese Selection" class="product-image">
-                <div class="product-info">
-                    <h3 class="product-title">Artisan Cheese Selection</h3>
-                    <p class="product-description">A curated selection of handcrafted cheeses from small-batch producers around the world.</p>
-                    <div class="product-footer">
-                        <span class="product-price">$24.99</span>
-                        <a href="#" class="view-details-btn">View Details</a>
-                    </div>
-                </div>
-            </div>
-            </div>
-            </div>
-        </section> 
-
+        </section>
 
         <footer class="footer">
-    <div class="footer-container">
-        
-    <div class="footer-col">
-    <h3>Food&Baverage</h3>
-    <p>Premium food and beverage products with quality ingredients and exceptional taste.</p>
-    </div>
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Food &amp; Beverage</h3>
+                    <p>Premium food and beverage products with quality ingredients and exceptional taste.</p>
+                </div>
 
-    <div class="footer-col">
-        <h3>Quick Links</h3>
-        <ul>
-        <li><a href="/index.htm">Home</a></li>
-        <li><a href="/porduct.htm">Products</a></li>
-        <li><a href="/About.htm">About Us</a></li>
-        <li><a href="/contact.htm">Contact</a></li>
-        </ul>
-    </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./porduct.html">Products</a></li>
+                        <li><a href="./About.html">About Us</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
 
-    <!-- Column 3 -->
-    <div class="footer-col">
-        <h3>Contact Us</h3>
-        <p>Fawzy Mouaz,sumoha<br>
-        Alexandria, EG </p>
-        <p>Phone: (+20) 1288454289<br>
-        Email: info@Food&Baverege@gmail.com</p>
-        <div class="social-icons">
-        <a href="#">📘</a>
-        <a href="#">📸</a>
-        <a href="#">🐦</a>
-    </div>
-    </div>
-    </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <p>Fawzy Mouaz, Smouha<br>Alexandria, EG</p>
+                    <p>Phone: (+20) 1288454289<br>Email: info@Food&amp;Baverage.com</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📸</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+            </div>
 
-    <div class="footer-bottom">
-    <p>©Code By AmrAssal. All rights reserved.</p>
+            <div class="footer-bottom">
+                <p>© Code By AmrAssal. All rights reserved.</p>
+            </div>
+        </footer>
     </div>
-</footer>
-    </div>
-    <script  >
-        const menutoggle = document.getElementById("menu-toggle");
-        const navlinks = document.getElementById("navlinks")
-
-        menutoggle.addEventListener("click", () =>{
-            navlinks.classList.toggle("show")
-        })
-    </script>
+    <script src="./app.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
 </body>
 </html>

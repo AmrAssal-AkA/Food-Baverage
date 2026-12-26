@@ -3,156 +3,150 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Food&Bavarage</title>
+    <title>Food &amp; Beverage</title>
     <link rel="icon" type="image/svg" href="./assets/icons/icon.svg" />
-    <link rel="stylesheet" type="text/css" href="./css/style.css" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="./css/style.css" />
 </head>
 <body>
     <div class="container-fluid">
         <header class="nav">
-            <span class="logoHundler">
-                <img src="./assets/icons/logo.jpeg" alt="Food&Bavarge Logo" />
-            </span>
-            <div class="nav-links" id="navlinks">
-                <ul >
+            <a href="./index.html" class="logoHundler">
+                <img src="./assets/icons/logo.jpeg" alt="Food &amp; Beverage Logo" />
+            </a>
+            <nav class="nav-links" id="navlinks" aria-label="Main navigation">
+                <ul>
                     <li>
-                        <a href="/" class="active">Home</a>
+                        <a href="./index.html" class="active">Home</a>
                     </li>
                     <li>
-                        <a href="./porduct.html" >Product</a>
+                        <a href="./porduct.html">Product</a>
                     </li>
                     <li>
-                        <a href="./About.html" >About</a>
+                        <a href="./About.html">About</a>
                     </li>
                     <li>
-                        <a href="./contact.html" >Contact</a>
+                        <a href="./contact.html">Contact</a>
                     </li>
                 </ul>
-            </div>
-                <div class="menu-toggle" id="menuToggle">
-                    &#9776;
-                </div>
-        </header>  
+            </nav>
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                &#9776;
+            </button>
+        </header>
 
         <section class="Banner">
-            
-            <div>
-            <h1>Exceptional Food &  <br />
-                Beverage Products</h1>
-            <p>Premium ingredients. Exceptional taste. Delivered to your doorstep.</p>
-            <form>
-                <button type="submit" class="Shop-btn">Shop Now</button>
-                <button type="submit" class="learn-btn">Learn more</button>
-            </form>
+            <div class="banner-content">
+                <h1>Exceptional Food &amp; <br />Beverage Products</h1>
+                <p>Premium ingredients. Exceptional taste. Delivered to your doorstep.</p>
+                <div class="banner-actions">
+                    <a href="./porduct.html" class="Shop-btn">Shop Now</a>
+                    <a href="./About.html" class="learn-btn">Learn More</a>
+                </div>
             </div>
         </section>
 
         <section class="products-section">
-            <h2><span style="color: darkred;">Featured</span> Product</h2>
+            <h2 class="home-section-title"><span>Featured</span> Products</h2>
             <div class="products-grid">
                 <div class="product-card">
-                    <img src="./assets/images/product1.jpeg" alt="organic coffee" class="product-image"/>
-                <div class="product-info" >
-                    <h3 class="product-title">Organic Coffee Blend</h3>
-                    <p class="product-description">A smooth, rich blend of organic coffee beans with notes of chocolate and caramel.</p>
-                    <div class="product-footer">
-                        <span class="product-price">$14.99</span>
-                        <a href="#" class="view-details-btn">View Details</a>
+                    <div class="product-image-wrap">
+                        <img src="./assets/images/product1.jpeg" alt="Organic Coffee Blend" class="product-image" />
                     </div>
-                </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Organic Coffee Blend</h3>
+                        <p class="product-description">A smooth, rich blend of organic coffee beans with notes of chocolate and caramel.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$14.99</span>
+                            <a href="./porduct.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
                 </div>
                 <div class="product-card">
-                <img src="./assets/images/Bread.jpg" alt="Artisan Sourdough Bread" class="product-image">
-                <div class="product-info">
-                    <h3 class="product-title">Artisan Sourdough Bread</h3>
-                    <p class="product-description">Handcrafted sourdough bread made with traditional fermentation methods and organic flour.</p>
-                    <div class="product-footer">
-                        <span class="product-price">$8.49</span>
-                        <a href="#" class="view-details-btn">View Details</a>
+                    <div class="product-image-wrap">
+                        <img src="./assets/images/Bread.jpg" alt="Artisan Sourdough Bread" class="product-image" />
                     </div>
-                </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Artisan Sourdough Bread</h3>
+                        <p class="product-description">Handcrafted sourdough bread made with traditional fermentation methods and organic flour.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$8.49</span>
+                            <a href="./porduct.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
                 </div>
                 <div class="product-card">
-            <img src="./assets/images/product3.jpeg" alt="Premium Honey Collection" class="product-image">
-                <div class="product-info">
-                    <h3 class="product-title">Premium Honey Collection</h3>
-                    <p class="product-description">Pure, raw honey harvested from sustainable apiaries, perfect for tea, baking, or straight from the jar.</p>
-                    <div class="product-footer">
-                        <span class="product-price">$12.99</span>
-                        <a href="#" class="view-details-btn">View Details</a>
+                    <div class="product-image-wrap">
+                        <img src="./assets/images/product3.jpeg" alt="Premium Honey Collection" class="product-image" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Premium Honey Collection</h3>
+                        <p class="product-description">Pure, raw honey harvested from sustainable apiaries, perfect for tea, baking, or straight from the jar.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$12.99</span>
+                            <a href="./porduct.html" class="view-details-btn">View Details</a>
+                        </div>
                     </div>
                 </div>
             </div>
-            </div>
-            <a href="/porduct.html" class="view-all-btn">View All Products</a>
-            <br />
+            <a href="./porduct.html" class="view-all-btn">View All Products</a>
         </section>
 
-        <section class="m-5">
-                <h2 class="text-center">
-                    <span style="color: darkred;">Our </span>Story
-                </h2>
-            <div class="row align-items-start">
-            <div class="col-6 mt-5">
-                <p class="text-left fs-5">
-                At Our Store, we believe in the power of good food to bring people together. Our journey began with a simple passion for creating products that delight the senses and nourish the body.
-                Today, we continue to source the finest ingredients from trusted suppliers, crafting food and beverages that honor traditional techniques while embracing innovative flavors.
-                </p>
-            </div>  
-            <div class="col-6 story-image">
-                <img src="./assets/images/OurStory.jpeg"/>
-            </div>
+        <section class="home-story-section">
+            <div class="container">
+                <h2 class="home-section-title"><span>Our</span> Story</h2>
+                <div class="row align-items-center g-5">
+                    <div class="col-12 col-lg-6">
+                        <p class="home-story-text">
+                            At Our Store, we believe in the power of good food to bring people together. Our journey began with a simple passion for creating products that delight the senses and nourish the body.
+                        </p>
+                        <p class="home-story-text">
+                            Today, we continue to source the finest ingredients from trusted suppliers, crafting food and beverages that honor traditional techniques while embracing innovative flavors.
+                        </p>
+                    </div>
+                    <div class="col-12 col-lg-6 story-image">
+                        <img src="./assets/images/OurStory.jpeg" alt="Fresh artisan food prepared in our kitchen" />
+                    </div>
+                </div>
             </div>
         </section>
 
-    <footer class="footer">
-    <div class="footer-container">
-        
-    <div class="footer-col">
-    <h3>Food&Baverage</h3>
-    <p>Premium food and beverage products with quality ingredients and exceptional taste.</p>
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Food &amp; Beverage</h3>
+                    <p>Premium food and beverage products with quality ingredients and exceptional taste.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./porduct.html">Products</a></li>
+                        <li><a href="./About.html">About Us</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <p>Fawzy Mouaz, Smouha<br>Alexandria, EG</p>
+                    <p>Phone: (+20) 1288454289<br>Email: info@Food&amp;Baverage.com</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📸</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© Code By AmrAssal. All rights reserved.</p>
+            </div>
+        </footer>
     </div>
 
-    <div class="footer-col">
-        <h3>Quick Links</h3>
-        <ul>
-        <li><a href="/index.htm">Home</a></li>
-        <li><a href="/porduct.htm">Products</a></li>
-        <li><a href="/About.htm">About Us</a></li>
-        <li><a href="/contact.htm">Contact</a></li>
-        </ul>
-    </div>
-
-    <!-- Column 3 -->
-    <div class="footer-col">
-        <h3>Contact Us</h3>
-        <p>Fawzy Mouaz,sumoha<br>
-        Alexandria, EG </p>
-        <p>Phone: (+20) 1288454289<br>
-        Email: info@Food&Baverege@gmail.com</p>
-        <div class="social-icons">
-        <a href="#">📘</a>
-        <a href="#">📸</a>
-        <a href="#">🐦</a>
-    </div>
-    </div>
-    </div>
-
-    <div class="footer-bottom">
-    <p>©Code By AmrAssal. All rights reserved.</p>
-    </div>
-</footer>
-    </div>
-
-    <script>
-        const menutoggle = document.getElementById("menuToggle");
-        const navlinks = document.getElementById("navlinks");
-
-        menutoggle.addEventListener("click", () =>{
-            navlinks.classList.toggle("show")
-        })
-    </script>
+    <script src="./app.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
 </body>
 </html>
